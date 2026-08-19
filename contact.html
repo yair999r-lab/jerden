@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <link rel="stylesheet" href="contact.css">
+  </head>
+  <body>
+    <div class="all">
+      <header class="header top">
+        <h2 class="top-text">הגינה של מיכל</h2>
+        <nav class="nevber">
+          <a class="nav-but" id="home-but" href="home.html">בית</a>
+          <a class="nav-but" id="contact-but" href="#">צור קשר</a>
+        </nav>
+      </header>
+      <main class="main">
+        <div class="top-main">
+          <h1 class="header-main">נשמח לשמוע ממכם</h1>
+          <p class="text">שאלות על צמחים, הזמנות ומשלוחים - כל התשובות כאן</p>
+        </div>
+        <section class="info block">
+          <h3 class="heade">מגיעים אלינו</h3>
+          <article class="all-info-card">
+            <div class="info-card">
+              <p>כתובת</p>
+              <h3 class="info-haed">רחוב הגפן 12</h3>
+            </div>
+            <div class="info-card">
+              <p>שעות פתיחה</p>
+              <h3 class="info-haed">א`-ה`: 19:00-09:00</h3>
+            </div>
+            <div class="info-card">
+              <p>שישי</p>
+              <h3 class="info-haed">14:00-09:00</h3>
+            </div>
+            <div class="info-card">
+              <p>טלפון</p>
+              <h3 class="info-haed">1-800-394-747</h3>
+            </div>
+          </article>
+        </section>
+        <section class="contact">
+          <header class="form-head">
+            <h2>השאירו פרטים ונחזור אליכם</h2>
+            <p>מתלבטים איזה צמח מתאים לבית שלכם? מלאו את הפרטים ואחת המומחיות שלנו תחזור אליכם עם המלצה אישית</p>
+          </header>
+          <form class="form" action="/contact" method="post">
+          <div class="form-group">
+          <label for="full-name">שם מלא</label>
+          <input class="post" type="text" id="full-name" minlength="4" name="name" placeholder="מיכל כהן" required></div>
+          <div class="form-group">
+          <label for="email">אימייל לחזרה</label>
+          <input class="post" type="email" id="email" name="email" required placeholder="you@example.com"></div>
+          <div class="form-group">
+          <label for="selection">איך נוכל לעזור?</label>
+          <select class="post" name="help" id="selection">
+            <option disabled selected>שאלה כללית</option>
+            <option value="lighting">תנאי תאורה</option>
+            <option value="investment">רמת השקעה וזמן</option>
+            <option value="safety">בטיחות בבית</option>
+            <option value="Purpose-of-purchase">מטרת הרכישה</option>
+            <option value="return">תנאי החזרה</option>
+          </select></div>
+          <div class="form-group">
+          <label for="free-text">ספרו לנו קצת</label>
+          <textarea class="post" name="text" id="free-text" placeholder="למשל: מחפשת צמח לפינת אוכל עם מעט אור טבעי..." rows="4" maxlength="150"></textarea></div>
+          <button class="contact-but" type="submit">שליחת הפנייה</button>
+          </form>
+        </section>
+      </main>
+      <footer>
+        <nav class="nevber">
+          <a class="nav-but" href="home.html">בית</a>
+          <a class="nav-but" href="#">צור קשר</a>
+        </nav>
+        <p class="top-text">הגינה של מיכל - עם אהבה מים ואור שמש</p>
+      </footer>
+    </div>
+    
+  </body>
+</html>
